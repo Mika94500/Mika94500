@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Mika TEIXEIRA 👋
 
-<!--
-**Mika94500/Mika94500** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Business Student at **Institut Mines-Télécom Business School (IMT-BS)**  
+💻 Interested in **Data Science, Software Development & Artificial Intelligence**  
+🌱 Currently learning Python, data analysis and open-source development.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a business student developing my technical skills and exploring the intersection between technology, data and business.
+
+I'm particularly interested in:
+- 📊 Data Science & Data Analytics
+- 🐍 Python Programming
+- 🤖 Artificial Intelligence & Machine Learning
+- 💡 Open Source Software
+- 🌍 Technology for positive impact
+
+## 🛠️ Technologies & Tools
+
+**Currently learning**
+- Python
+- SQL
+- Git & GitHub
+- Data Analysis
+
+**Areas of interest**
+- Machine Learning
+- Data Visualization
+- Automation
+- Software Development
+
+## 🎯 Current Goals
+
+- Build practical programming projects.
+- Improve my Python and data science skills.
+- Contribute to open-source projects.
+- Collaborate with developers and learn from the community.
+
+
